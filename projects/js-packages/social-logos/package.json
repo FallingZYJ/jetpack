@@ -38,7 +38,7 @@
 	"devDependencies": {
 		"@types/react": "18.3.18",
 		"@types/react-dom": "18.3.5",
-		"glob": "11.0.0",
+		"glob": "11.1.0",
 		"svg2ttf": "^6.0.3",
 		"svgicons2svgfont": "^15.0.0",
 		"svgo": "^3.3.2",
